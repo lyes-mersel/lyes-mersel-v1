@@ -40,7 +40,7 @@ const Home = () => {
                 variant="outline"
                 className="flex items-center gap-3 font-jetBrainsMono text-md font-bold bg-primary hover:bg-accent text-accent hover:text-primary border-accent rounded-xl transition-all duration-500"
               >
-                <a href="/files/CV - Lyes Mersel.pdf" download>
+                <a href="/files/CV - Lyes Mersel - Eng.pdf" download>
                   Download CV
                   <FiDownload className="text-xl" />
                 </a>
