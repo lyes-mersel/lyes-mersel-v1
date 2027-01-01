@@ -55,9 +55,16 @@ export const experience: {
   description: "Here's a quick overview of my professional journey:",
   items: [
     {
+      company: 'BigNova Learning',
+      position: 'Full Stack Instructor',
+      duration: '12/2026 - Current',
+      employmentType: 'Part-time',
+      workArrangement: 'Hybrid',
+    },
+    {
       company: 'Freelance',
       position: 'Independent Software Engineer',
-      duration: '09/2026 - Current',
+      duration: '10/2026 - Current',
       employmentType: 'Self-employed',
       // workArrangement: 'Self-employed',
     },
